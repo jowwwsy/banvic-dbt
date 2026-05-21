@@ -1,0 +1,9 @@
+sources:
+  - name: erp
+    description: Sistema ERP da Banvic 
+    schema: erp_banvic
+    tables:
+      - name: localidades
+        description: Tabela fonte de localidades com informações de cidade e estado.
+      - name: clientes
+        description: Tabela fonte de clientes com dados PII da Banvic.
